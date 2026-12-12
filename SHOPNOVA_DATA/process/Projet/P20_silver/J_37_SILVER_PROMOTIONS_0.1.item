@@ -1,17 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMapper="http://www.talend.org/mapper" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Default" jobType="Standard">
   <context confirmationNeeded="false" hide="false" name="Default">
-    <contextParameter comment="" name="db_snow_ods_jdbcurlsuffix" prompt="db_snow_ods_jdbcurlsuffix?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_7d570c270242480caaf578"/>
-    <contextParameter comment="" name="db_snow_ods_dbschema" prompt="db_snow_ods_dbschema?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_174dab7a7dd54292a8030a"/>
-    <contextParameter comment="" name="db_snow_ods_password" prompt="db_snow_ods_password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="" internalId="_0127ae6188b943a6ba641c"/>
-    <contextParameter comment="" name="db_snow_ods_database" prompt="db_snow_ods_database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_be5050e1d31943fa9ba484"/>
-    <contextParameter comment="" name="db_snow_ods_warehouse" prompt="db_snow_ods_warehouse?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_56050d8af90842ff913dfe"/>
-    <contextParameter comment="" name="db_snow_ods_account" prompt="db_snow_ods_account?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_7e7672e3d23842e99f4531"/>
-    <contextParameter comment="" name="db_snow_ods_role" prompt="db_snow_ods_role?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_1d694e0a4c1a4afd877b72"/>
-    <contextParameter comment="" name="db_snow_ods_userId" prompt="db_snow_ods_userId?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_c87697c642294b2aad0602"/>
-    <contextParameter comment="" name="db_snow_ods_jdbcparameters" prompt="db_snow_ods_jdbcparameters?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_8ed0d12959e644f3913904"/>
-    <contextParameter comment="" name="db_snow_ods_logintimeout" prompt="db_snow_ods_logintimeout?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_cda460dec7bd45fe93629c"/>
-    <contextParameter comment="" name="dossier_sources" prompt="dossier_sources?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="C:/formation/shopnova/projet/ShopNova_projet_donnees" internalId="_8b0f66ab3d2b4c5aa442df"/>
     <contextParameter comment="" name="execution_id" prompt="execution_id?" promptNeeded="false" repositoryContextId="built-in" type="id_Long" value="0" internalId="_799f32857091415ea658c7"/>
     <contextParameter comment="" name="db_snow_com_silver_loginTimeout" prompt="db_snow_com_silver_loginTimeout?" promptNeeded="false" repositoryContextId="_qZYKcPTVEfGg26R5AUJobQ" type="id_String" value="15" internalId="_ASreQPZxEfG9-5W_wD-ccQ"/>
     <contextParameter comment="" name="db_snow_com_silver_jdbcUrlSuffix" prompt="db_snow_com_silver_jdbcUrlSuffix?" promptNeeded="false" repositoryContextId="_qZYKcPTVEfGg26R5AUJobQ" type="id_String" value=".snowflakecomputing.com" internalId="_ASreQfZxEfG9-5W_wD-ccQ"/>
@@ -567,7 +556,7 @@
       <column key="false" length="-1" name="promo_id" nullable="true" pattern="" precision="-1" sourceType="" type="id_Long" usefulColumn="true"/>
     </metadata>
     <nodeData xsi:type="TalendMapper:MapperData">
-      <uiProperties shellMaximized="true"/>
+      <uiProperties/>
       <varTables sizeState="INTERMEDIATE" name="Var"/>
       <outputTables sizeState="INTERMEDIATE" name="rowPromoChevauchee" expressionFilter="rowPromoAutre.promo_id != null &amp;&amp; !rowPromoAutre.promo_id.equals(rowPromo.promo_id) &amp;&amp; rowPromoAutre.date_debut != null &amp;&amp; rowPromo.date_debut != null &amp;&amp; TalendDate.compareDate(rowPromoAutre.date_debut, rowPromo.date_fin) &lt;= 0 &amp;&amp; TalendDate.compareDate(rowPromoAutre.date_fin, rowPromo.date_debut) >= 0 &amp;&amp; (rowPromoAutre.remise_pct.compareTo(rowPromo.remise_pct) > 0 || (rowPromoAutre.remise_pct.compareTo(rowPromo.remise_pct) == 0 &amp;&amp; rowPromoAutre.promo_id &lt; rowPromo.promo_id))" activateExpressionFilter="true">
         <mapperTableEntries name="promo_id" expression="rowPromo.promo_id" type="id_Long" nullable="true"/>
@@ -737,7 +726,7 @@
       <column key="false" length="-1" name="maj_le" nullable="true" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;" precision="-1" sourceType="" type="id_Date" usefulColumn="true"/>
     </metadata>
     <nodeData xsi:type="TalendMapper:MapperData">
-      <uiProperties shellMaximized="true"/>
+      <uiProperties/>
       <varTables sizeState="INTERMEDIATE" name="Var"/>
       <outputTables sizeState="INTERMEDIATE" name="rowPromotionsSilver">
         <mapperTableEntries name="promo_id" expression="rowPromotions.promo_id" type="id_Long" nullable="true"/>
@@ -847,12 +836,12 @@
   <connection connectorName="TRIGGER_OUTPUT_1" label="OnComponentOk (TRIGGER_OUTPUT_1)" lineStyle="3" metaname="JL_LOAD_CONTEXT_1" offsetLabelX="0" offsetLabelY="0" source="JL_LOAD_CONTEXT_1" target="tDBConnection_1">
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="TRIGGER_OUTPUT_1_2" show="false"/>
   </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tDBConnection_1" offsetLabelX="0" offsetLabelY="0" source="tDBConnection_1" target="tDBConnection_2">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk5" show="false"/>
+  </connection>
   <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tDBConnection_1" offsetLabelX="0" offsetLabelY="0" source="tDBConnection_1" target="tDBRow_1">
     <elementParameter field="CHECK" name="ACTIVATE" value="false" show="false"/>
     <elementParameter field="TEXT" name="UNIQUE_NAME" value="SUBJOB_OK_3" show="false"/>
-  </connection>
-  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tDBConnection_1" offsetLabelX="0" offsetLabelY="0" source="tDBConnection_1" target="tDBConnection_2">
-    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk5" show="false"/>
   </connection>
   <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tDBRow_1" offsetLabelX="0" offsetLabelY="0" source="tDBRow_1" target="tDBInput_1">
     <elementParameter field="CHECK" name="ACTIVATE" value="false" show="false"/>
