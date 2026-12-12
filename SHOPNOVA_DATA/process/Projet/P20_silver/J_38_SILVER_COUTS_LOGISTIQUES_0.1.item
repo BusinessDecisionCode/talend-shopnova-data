@@ -547,7 +547,7 @@
       <column key="false" length="-1" name="maj_le" nullable="true" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;" precision="-1" sourceType="" type="id_Date" usefulColumn="true"/>
     </metadata>
     <nodeData xsi:type="TalendMapper:MapperData">
-      <uiProperties/>
+      <uiProperties shellMaximized="true"/>
       <varTables sizeState="INTERMEDIATE" name="Var">
         <mapperTableEntries name="an" expression="rowCouts.trimestre == null ? null : Integer.valueOf(rowCouts.trimestre.substring(0, 4))" type="id_Integer" nullable="true"/>
         <mapperTableEntries name="t" expression="rowCouts.trimestre == null ? null : Integer.valueOf(rowCouts.trimestre.substring(rowCouts.trimestre.length() - 1))" type="id_Integer" nullable="true"/>
