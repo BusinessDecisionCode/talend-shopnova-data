@@ -1,5 +1,5 @@
 {
-  "itemId" : "_0234a47e231b42abbc09c5",
+  "itemId" : "_c6cb5fb1b4884c6a9fdb7c",
   "contextList" : [ {
     "contextName" : "Default",
     "repoId" : "_qZYKcPTVEfGg26R5AUJobQ",
@@ -36,37 +36,37 @@
     } ]
   }, {
     "contextName" : "Default",
-    "repoId" : "_kGM8MPTVEfGg26R5AUJobQ",
+    "repoId" : "_tbQnEPTVEfGg26R5AUJobQ",
     "parameterList" : [ {
-      "id" : "_kGjhg_TVEfGg26R5AUJobQ",
-      "name" : "db_snow_com_bronze_userId"
+      "id" : "_tb2c-vTVEfGg26R5AUJobQ",
+      "name" : "db_snow_com_gold_userId"
     }, {
-      "id" : "_kGjhhvTVEfGg26R5AUJobQ",
-      "name" : "db_snow_com_bronze_password"
+      "id" : "_tb2c8vTVEfGg26R5AUJobQ",
+      "name" : "db_snow_com_gold_password"
     }, {
-      "id" : "_kGjhgvTVEfGg26R5AUJobQ",
-      "name" : "db_snow_com_bronze_dbSchema"
+      "id" : "_tb2c8_TVEfGg26R5AUJobQ",
+      "name" : "db_snow_com_gold_dbSchema"
     }, {
-      "id" : "_kGjhivTVEfGg26R5AUJobQ",
-      "name" : "db_snow_com_bronze_jdbcParameters"
+      "id" : "_tb2c-fTVEfGg26R5AUJobQ",
+      "name" : "db_snow_com_gold_loginTimeout"
     }, {
-      "id" : "_kGjhh_TVEfGg26R5AUJobQ",
-      "name" : "db_snow_com_bronze_database"
+      "id" : "_tb2c9_TVEfGg26R5AUJobQ",
+      "name" : "db_snow_com_gold_warehouse"
     }, {
-      "id" : "_kGjhhPTVEfGg26R5AUJobQ",
-      "name" : "db_snow_com_bronze_account"
+      "id" : "_tb2c9vTVEfGg26R5AUJobQ",
+      "name" : "db_snow_com_gold_jdbcUrlSuffix"
     }, {
-      "id" : "_kGjhgfTVEfGg26R5AUJobQ",
-      "name" : "db_snow_com_bronze_warehouse"
+      "id" : "_tb2c-PTVEfGg26R5AUJobQ",
+      "name" : "db_snow_com_gold_account"
     }, {
-      "id" : "_kGjhifTVEfGg26R5AUJobQ",
-      "name" : "db_snow_com_bronze_role"
+      "id" : "_tb2c9fTVEfGg26R5AUJobQ",
+      "name" : "db_snow_com_gold_database"
     }, {
-      "id" : "_kGjhhfTVEfGg26R5AUJobQ",
-      "name" : "db_snow_com_bronze_loginTimeout"
+      "id" : "_tb2c8fTVEfGg26R5AUJobQ",
+      "name" : "db_snow_com_gold_jdbcParameters"
     }, {
-      "id" : "_kGjhiPTVEfGg26R5AUJobQ",
-      "name" : "db_snow_com_bronze_jdbcUrlSuffix"
+      "id" : "_tb2c9PTVEfGg26R5AUJobQ",
+      "name" : "db_snow_com_gold_role"
     } ]
   } ]
 }
