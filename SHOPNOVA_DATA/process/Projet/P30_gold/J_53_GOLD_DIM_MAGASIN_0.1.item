@@ -1,17 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Default" jobType="Standard">
   <context confirmationNeeded="false" hide="false" name="Default">
-    <contextParameter comment="" name="db_snow_ods_jdbcurlsuffix" prompt="db_snow_ods_jdbcurlsuffix?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_c3ac2b598ac24be783c91a"/>
-    <contextParameter comment="" name="db_snow_ods_dbschema" prompt="db_snow_ods_dbschema?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_efa0c74e5bf9443b95fecb"/>
-    <contextParameter comment="" name="db_snow_ods_password" prompt="db_snow_ods_password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="" internalId="_fe80f5410a444c3b86358e"/>
-    <contextParameter comment="" name="db_snow_ods_database" prompt="db_snow_ods_database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_b388cbfc9aaa41758a0a93"/>
-    <contextParameter comment="" name="db_snow_ods_warehouse" prompt="db_snow_ods_warehouse?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_4001e282c2e8433995ac2c"/>
-    <contextParameter comment="" name="db_snow_ods_account" prompt="db_snow_ods_account?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_cd39c52c451248d8a0f141"/>
-    <contextParameter comment="" name="db_snow_ods_role" prompt="db_snow_ods_role?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_3975d47ff9864a938e8854"/>
-    <contextParameter comment="" name="db_snow_ods_userId" prompt="db_snow_ods_userId?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_72825956857b4cfb8d23b3"/>
-    <contextParameter comment="" name="db_snow_ods_jdbcparameters" prompt="db_snow_ods_jdbcparameters?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_7d0b898de25943b089ac7e"/>
-    <contextParameter comment="" name="db_snow_ods_logintimeout" prompt="db_snow_ods_logintimeout?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_d0b2fcc1b7924bbd9f613b"/>
-    <contextParameter comment="" name="dossier_sources" prompt="dossier_sources?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="C:/formation/shopnova/projet/ShopNova_projet_donnees" internalId="_9f54e5d8ac3e42f4918fd8"/>
     <contextParameter comment="" name="execution_id" prompt="execution_id?" promptNeeded="false" repositoryContextId="built-in" type="id_Long" value="0" internalId="_7abac912235d48be81a89e"/>
     <contextParameter comment="" name="db_snow_com_silver_loginTimeout" prompt="db_snow_com_silver_loginTimeout?" promptNeeded="false" repositoryContextId="_qZYKcPTVEfGg26R5AUJobQ" type="id_String" value="15" internalId="_V5VFYPWnEfG9-5W_wD-ccQ"/>
     <contextParameter comment="" name="db_snow_com_silver_jdbcUrlSuffix" prompt="db_snow_com_silver_jdbcUrlSuffix?" promptNeeded="false" repositoryContextId="_qZYKcPTVEfGg26R5AUJobQ" type="id_String" value=".snowflakecomputing.com" internalId="_V5VFYfWnEfG9-5W_wD-ccQ"/>
